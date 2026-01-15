@@ -1,0 +1,7 @@
+{
+  "name": "EduGuide AI",
+  "description": "A high-fidelity study ecosystem featuring AI tutoring, interactive flashcards, daily challenges, and deep performance analytics with dynamic theming.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
